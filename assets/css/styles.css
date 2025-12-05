@@ -1,0 +1,52 @@
+*{
+    margin: 0; 
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Logo */
+#logo-img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    background: transparent;
+}
+
+#brand {
+    font-weight: 700;
+    margin-left: 10px;
+}
+
+#brand-span {
+    color: #16ec4f; 
+}
+
+/* Card */
+#card-cadastro {
+    max-width: 450px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+/* Botão cadastrar */
+#btn-cadastrar {
+    background-color: #30c659;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+#btn-cadastrar:hover {
+    background-color: #146c43;
+}
+
+/* Link de voltar */
+#link-voltar {
+    text-decoration: none;
+    color: #30c659;
+}
+
+#link-voltar:hover {
+    text-decoration: underline;
+}
